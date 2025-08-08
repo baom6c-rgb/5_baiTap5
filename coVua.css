@@ -1,0 +1,45 @@
+body {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    border: 20px solid orange;
+    display: grid;
+    grid-template-columns: 30px repeat(8, 60px);
+    grid-template-rows: 30px repeat(8, 60px);
+    box-sizing: content-box;
+}
+.so {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    background-color: orange;
+    font-size: 20px;
+}
+
+.chu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    background-color: orange;
+    font-size: 20px;
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+}
+
+.trang {
+    background-color: #ffffff;
+}
+
+.den {
+    background-color: #000000;
+}
